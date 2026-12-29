@@ -70,7 +70,7 @@ public class NewYearApplication {
                         border: 1px solid rgba(255, 255, 255, 0.2);
                         background: rgba(15, 23, 42, 0.8);
                         color: #fff;
-                        width: 60%;
+                        width: 60%%;
                     }
                     button {
                         padding: 10px 18px;
